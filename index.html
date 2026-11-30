@@ -32,7 +32,9 @@
   <!-- ============ 日本語版 ============ -->
   <section id="lang-ja">
     <h1>プライバシーポリシー（どこだっけ）</h1>
-    <p class="meta"><strong>制定日: 2026年11月16日 / 最終改定日: 2026年11月21日 / 施行日: 2026年11月21日</strong></p>
+    <p class="meta"><strong>制定日: 2026年11月16日 / 最終改定日: 2026年12月1日 / 施行日: 2026年12月1日</strong></p>
+
+    <div class="note"><strong>2026年12月1日の改定</strong>: 料金看板の写真を、利用者が選んだときに運営者のサーバーを通して Google Cloud の AI へ送って読み取る機能（第 4 章 (9)）、そのためのアプリの正当性の確認（第 4 章 (10)）、AI 読み取りの回数を増やすための広告（第 4 章 (3)）を追記しました。</div>
 
     <h2>1. 適用範囲とアプリ情報</h2>
     <p>本プライバシーポリシー（以下「本ポリシー」）は、個人開発者（Individual Developer）〔運営者: Arrow Code Lab〕が提供するモバイルアプリケーション「どこだっけ」（英語名: Which Level?、Android のパッケージ名および iOS のバンドル ID: com.arrowcodelab.whichlevel、以下「本アプリ」）における利用者情報の取り扱いについて定めるものです。</p>
@@ -40,20 +42,22 @@
     <p>本アプリは、欧州経済領域（EEA）、英国およびスイスでは提供していません。</p>
 
     <h2>2. 本アプリで取り扱う情報</h2>
-    <p>本アプリでは、以下の情報を扱います。これらの情報は<strong>利用者の端末内に保存されます</strong>。本アプリは現在、運営者が管理するサーバーを持たず、これらの情報を運営者へ送信していません。外部へ送信される情報は、第 4 章に記載したものに限られます。今後、クラウドの AI サービス等を使う機能を追加する場合の取り扱いは、第 4 章 (9) をご覧ください。</p>
+    <p>本アプリでは、以下の情報を扱います。これらの情報は<strong>利用者の端末内に保存されます</strong>。運営者が管理するサーバーは、料金看板の AI 読み取り（第 4 章 (9)）の中継だけで、利用者がこの機能を使ったときに料金看板の写真を受け取り、読み取りが終わったら保存せずに破棄します（あわせて、第 4 章 (9) に記載したアプリの正当性の確認のトークンと通信に必要な IP アドレス等が届きますが、これも保存しません）。この章に記載したそれ以外の情報を運営者へ送信することはありません。外部へ送信される情報は、第 4 章に記載したものに限られます。今後、クラウドの AI サービス等を使う機能をさらに追加する場合の取り扱いは、第 4 章 (11) をご覧ください。</p>
     <ul>
       <li><strong>駐車位置（位置情報）</strong>: 駐車した場所の緯度・経度とその精度。本アプリを開いたときに、その時刻と現在地を駐車の記録として自動で保存します。車までの距離・方向の案内にも現在地を使用します。「車から降りたら自動で記録」をオンにした場合は、車との接続が切れたときにも位置を取得します（第 3 章をご覧ください）。また、Android のクイック設定のタイル、または iOS の Siri・「ショートカット」アプリから「駐車位置を保存」を利用者が実行した場合は、そのときに現在地を 1 回取得し、次に本アプリを開いたときに駐車の記録にします。</li>
       <li><strong>気圧</strong>: 駐車場の何階にいるかを判定するために、端末の気圧センサーで計測した気圧とその計測時刻。</li>
       <li><strong>利用者が入力した情報</strong>: 階・柱番号・メモ・お気に入りの設定、手で入力・修正した駐車料金の規則（日本国内のみ）。</li>
       <li><strong>写真</strong>: 本アプリ内のカメラで撮影した駐車場所の周りや料金看板の写真と、写真に付けたラベル（1 件の記録につき 5 枚まで。音声は記録しません）。写真は本アプリ専用の保存領域に保存され、端末の写真ギャラリーには表示されません。</li>
-      <li><strong>写真から読み取った文字</strong>: 写真に写った柱番号や案内表示などの文字。文字の読み取りは、Google ML Kit の文字認識機能を使って<strong>端末内で処理</strong>し、写真を外部へ送信することはありません。</li>
-      <li><strong>料金看板から読み取った料金</strong>（日本国内のみ）: 料金看板の写真から読み取った料金の規則と、それをもとにした駐車料金の試算。料金看板の文字の読み取りと料金の規則の組み立ては<strong>端末内で処理</strong>し、写真や読み取った文字を外部へ送信することはありません（第 4 章 (8) をご覧ください）。料金の読み取りと試算は、端末の地域の設定が日本の場合（地域が設定されていない場合は、言語が日本語の場合）にだけ行い、それ以外では料金看板の写真を保存するだけにします。</li>
-      <li><strong>地名</strong>: 駐車位置の緯度・経度から取得した地名（第 4 章の住所変換を使用します）。</li>
+      <li><strong>写真から読み取った文字</strong>: 写真に写った柱番号や案内表示などの文字。文字の読み取りは、Google ML Kit の文字認識機能を使って<strong>端末内で処理</strong>し、写真を外部へ送信することはありません（料金看板の AI 読み取りを使った場合を除きます。第 4 章 (9) をご覧ください）。</li>
+      <li><strong>料金看板から読み取った料金</strong>（日本国内のみ）: 料金看板の写真から読み取った料金の規則と、それをもとにした駐車料金の試算。料金看板の文字の読み取りと料金の規則の組み立ては<strong>端末内で処理</strong>し、写真や読み取った文字を外部へ送信することはありません（第 4 章 (8) をご覧ください）。ただし、利用者が料金看板の AI 読み取りを使った場合は、その写真を外部へ送信します（第 4 章 (9) をご覧ください）。料金の読み取りと試算は、端末の地域の設定が日本の場合（地域が設定されていない場合は、言語が日本語の場合）にだけ行い、それ以外では料金看板の写真を保存するだけにします。</li>
+      <li><strong>AI の読み取り結果</strong>（日本国内のみ。料金看板の AI 読み取りを使った場合のみ）: AI が読み取った料金の規則、読み取った日時、自動で送って読み取ったか、その結果を料金の試算に使うかどうか、および送った写真から計算した値（同じ写真を二度送らないための目印で、写真そのものではありません）。写真ごとに保存し、写真を削除すると一緒に削除します。</li>
+      <li><strong>AI 読み取りの残り回数</strong>（日本国内のみ）: 料金看板の AI 読み取りを使える残りの回数。</li>
+      <li><strong>地名</strong>: 駐車位置の緯度・経度から取得した地名（第 4 章の住所変換を使用します）。地名を取得できなかった記録は、取得を試みた回数と日時を保存し、間をあけて取得し直します。</li>
       <li><strong>記録の状態</strong>: 記録の作成日時、駐車中か、車に戻ったか、戻った時刻。</li>
       <li><strong>自動での記録のデータ</strong>（「車から降りたら自動で記録」をオンにした場合のみ）: 車との接続が切れたときに取り置いた時刻・位置（緯度・経度・精度）・移動の速さ・気圧。次に本アプリを開いたときに駐車の記録にし、取り置きは消します。Android では、車として覚えた Bluetooth 機器の名前と Bluetooth アドレス、およびそれを Android Auto から自動で覚えたか利用者が選んだかも保存します。</li>
       <li><strong>除外する場所</strong>（「広告なし版」で「車から降りたら自動で記録」を使う場合のみ）: 自宅・職場など、車から降りても記録しない場所として利用者が登録した場所の名前・緯度・経度・範囲の半径（5 件まで）。登録の画面では、現在地を初期位置として地図に表示します。</li>
-      <li><strong>アプリの設定・利用状況</strong>: 初期設定の完了、最後に使用した日時と画面、駐車を記録したらすぐカメラを開くか・振動・料金看板を写真撮影の機能で撮るか・使用する地図アプリ・写真の保存期間・画面の外観（ライト／ダーク）・「車から降りたら自動で記録」とその通知のオン／オフ・料金の節目の通知のオン／オフと何分前に知らせるかなどの設定、アプリの評価のお願いを表示した日時、アプリの更新のお知らせを閉じた版と日時、起動にかかった時間などの記録。</li>
-      <li><strong>購入状態</strong>: 「広告なし版」を購入済みかどうか、およびストアが続けて「購入が無い」と答えた回数（写真の保存期間を無料版の期間へ戻すかどうかの判断に使います）。</li>
+      <li><strong>アプリの設定・利用状況</strong>: 初期設定の完了、最後に使用した日時と画面、駐車を記録したらすぐカメラを開くか・振動・料金看板を写真撮影の機能で撮るか・使用する地図アプリ・写真の保存期間・画面の外観（ライト／ダーク）・「車から降りたら自動で記録」とその通知のオン／オフ・料金の節目の通知のオン／オフと何分前に知らせるか・料金看板の AI 読み取りを端末で読めないときに自動で使うか・AI に送る前に確認するかなどの設定、アプリの評価のお願いを表示した日時、アプリの更新のお知らせを閉じた版と日時、起動にかかった時間などの記録。</li>
+      <li><strong>購入状態</strong>: 「広告なし版」を購入済みかどうか、購入の手続き中かどうか、およびストアが続けて「購入が無い」と答えた回数とその最初の日時（写真の保存期間を無料版の期間へ戻すかどうかの判断に使います）。</li>
       <li><strong>地図のキャッシュ</strong>: 第 4 章の Google Maps SDK が、表示した地図のデータを端末内に一時保存したもの。</li>
     </ul>
     <p>本アプリには、アカウント登録・ログインの機能はありません。氏名・メールアドレス・電話番号・連絡先などの情報は取得しません。</p>
@@ -76,15 +80,15 @@
       <li><strong>モーションセンサー</strong>（iOS: モーションとフィットネス）: 気圧の計測により、駐車場の何階にいるかを判定するために使用します。Android では、気圧センサーの使用に権限は必要ありません。</li>
       <li><strong>通知</strong>（Android 13 以降: POST_NOTIFICATIONS / iOS: 通知）: 「車から降りたら自動で記録」で記録したときのお知らせと、料金の節目（無料の時間の終わり・最大料金に達したとき・最大料金の期間が明ける前）のお知らせに使用します。利用者がこれらのお知らせをオンにしたときに求めます。通知は本アプリが端末内で予約・表示するもので、通知の文面には時刻や料金などが含まれます。ロック画面に表示される場合がありますので、必要に応じて端末の通知の設定を変更してください。</li>
       <li><strong>振動</strong>（Android: VIBRATE）: 操作時や案内時の振動に使用します。</li>
-      <li><strong>インターネット</strong>（Android: INTERNET）: 第 4 章に記載した地図・住所変換・広告・課金・アプリの更新の確認の通信に使用します。</li>
+      <li><strong>インターネット</strong>（Android: INTERNET）: 第 4 章に記載した地図・住所変換・広告・課金・アプリの更新の確認・料金看板の AI 読み取り・アプリの正当性の確認の通信に使用します。</li>
     </ul>
     <p>Android で「車から降りたら自動で記録」をオンにしている場合、車の候補（カーオーディオ・ハンズフリーとして名乗る機器）と Bluetooth で接続したあとに、Android Auto が使われているかどうかを端末内で確かめ、使われていればその機器を車として覚えます。Android Auto の利用状況を保存・送信することはありません。</p>
     <p>このほか、車の方向を示すために端末の方位センサー（コンパス）を使用します。この利用に権限は必要なく、センサーの値は案内の表示にのみ使い、保存・送信しません。</p>
     <p>写真は本アプリ専用の保存領域に保存するため、本アプリは写真ライブラリ・ストレージへのアクセス権限を使用しません。また、連絡先の権限は使用しません。マイクも使用しません（iOS では、写真の撮影に使うカメラの部品の都合でマイクの用途の説明を本アプリに含めていますが、本アプリは音声を記録せず、マイクの許可を求めません）。</p>
     <p>Android では、第 4 章の地図・広告・課金の SDK が、その機能に必要な権限（広告 ID の利用、課金、ネットワーク状態の確認等）を追加することがあります。</p>
 
-    <h2>4. 第三者サービス（地図・住所変換・広告・課金・AI）</h2>
-    <p>本アプリは、以下の第三者サービスを利用しています。これらのサービスへの送信は、各サービスの提供者のプライバシーポリシーに従って取り扱われます。</p>
+    <h2>4. 第三者サービス（地図・住所変換・広告・課金・AI・アプリの正当性の確認）</h2>
+    <p>本アプリは、以下の第三者サービスを利用しています。これらのサービスへの送信は、各サービスの提供者のプライバシーポリシーに従って取り扱われます。なお、(9) の運営者が管理するサーバーでの取り扱いは、本ポリシーに従います。</p>
 
     <p><strong>(1) 地図の表示（Google Maps）</strong><br>
     本アプリは、地図の表示に Google が提供する <strong>Google Maps SDK</strong>（Android 版・iOS 版）を利用しています。地図を表示するとき、以下の情報が Google に送信されます。駐車位置のメモや写真を Google に送信することはありませんが、表示する地図の範囲は駐車位置の近くになるため、<strong>位置に関する情報が地図の表示のために Google に送信されます</strong>。<br>
@@ -100,7 +104,7 @@
     詳細: Google プライバシーポリシー <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> / Apple プライバシーポリシー <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
 
     <p><strong>(3) 広告（Google AdMob）</strong><br>
-    本アプリは、広告配信のために Google が提供する <strong>Google AdMob（Google Mobile Ads）</strong> を利用し、画面にバナー広告を表示します（「広告なし版」の購入後は表示しません）。<br>
+    本アプリは、広告配信のために Google が提供する <strong>Google AdMob（Google Mobile Ads）</strong> を利用し、画面にバナー広告を表示します（「広告なし版」の購入後は表示しません）。また、料金看板の AI 読み取り（(9)）の回数を増やすために、利用者が選んだときに動画などの広告（リワード広告）を表示します。リワード広告は「広告なし版」を購入していても、利用者が選んだ場合に表示します。リワード広告で送信される情報は、以下のバナー広告と同じです。本アプリは、広告を見終えたかどうかの確認を端末内で行い、利用者を見分ける ID を広告に渡すことはありません。<br>
     <strong>送信先</strong>: Google LLC およびその関連会社、Google の広告パートナー<br>
     <strong>利用目的</strong>: 広告の配信・効果測定<br>
     <strong>送信される情報</strong>:</p>
@@ -141,21 +145,43 @@
     車までの道順を表示するとき、利用者が選んだ地図アプリ（Google マップ / Apple マップ）を開き、駐車位置の緯度・経度を渡します。地図アプリでの取り扱いは、それぞれの提供者のプライバシーポリシーに従います。</p>
 
     <p><strong>(7) 文字認識（Google ML Kit）</strong><br>
-    写真からの文字の読み取りは端末内で処理し、写真や読み取った文字は送信しません。ただし、ML Kit は機能の維持・改善のため、利用状況や性能に関する情報を Google に送信することがあります。<br>
+    写真からの文字の読み取りは端末内で処理し、写真や読み取った文字は送信しません（利用者が料金看板の AI 読み取りを使った場合は、(9) のとおりその写真を送信します）。ただし、ML Kit は機能の維持・改善のため、利用状況や性能に関する情報を Google に送信することがあります。<br>
     <strong>送信先</strong>: Google LLC<br>
     <strong>利用目的</strong>: ML Kit の動作状況の把握、機能の維持・改善<br>
     <strong>送信される情報</strong>: デバイス情報（端末モデル・OS バージョン等）、アプリの情報、ML Kit の利用状況・性能に関する情報<br>
     詳細: <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></p>
 
     <p><strong>(8) 料金看板の読み取り（端末内 AI。日本国内のみ）</strong><br>
-    料金看板の写真から料金の規則を組み立てるときは、端末に備わる AI を使い、<strong>端末内で処理</strong>します。看板の写真や読み取った文字、料金の規則を外部へ送信することはありません。端末内 AI を使えない端末では、本アプリ内の処理だけで読み取ります。</p>
+    料金看板の写真から料金の規則を組み立てるときは、端末に備わる AI を使い、<strong>端末内で処理</strong>します。看板の写真や読み取った文字、料金の規則を外部へ送信することはありません。端末内 AI を使えない端末では、本アプリ内の処理だけで読み取ります。利用者が選んだ場合に写真を外部の AI へ送って読み取る機能は、次の (9) をご覧ください。</p>
     <ul>
       <li><strong>Android</strong>: Google の Gemini Nano（端末の AICore 上で動くもの）を、ML Kit の生成 AI の機能（GenAI Prompt API）を通じて使います。ML Kit の利用状況・性能に関する情報の送信は、上記 (7) と同じです。AI のモデルの取得は端末（AICore）が行い、本アプリが取得を求めることはありません。</li>
       <li><strong>iOS</strong>: Apple の Foundation Models（Apple Intelligence の端末内のモデル）を使います。</li>
     </ul>
 
-    <p><strong>(9) クラウドの AI サービス等の利用（今後追加する場合）</strong><br>
-    本アプリは現在、写真や写真から読み取った文字を、外部の AI サービスへ送信していません。今後、料金看板や柱・階の表示の読み取りの精度を上げるため、または新しい機能を提供するために、写真・写真から読み取った文字・料金の規則・駐車位置などの情報を、外部の AI サービス（例: Google の Gemini API 等）や、運営者が管理または委託するサーバーへ送信して処理する機能を追加する場合があります。その場合は、次のとおり取り扱います。</p>
+    <p><strong>(9) 料金看板の AI 読み取り（日本国内のみ）</strong><br>
+    端末で料金看板を読み取れなかったときや、読み取りの結果を確かめたいときに、利用者の操作により、料金看板の写真を運営者のサーバーを通して Google Cloud の Vertex AI で動く AI（Google の Gemini）へ送り、料金の規則を読み取ります。<br>
+    <strong>送信するとき</strong>: 利用者が「AI で読み直す」を押し、確認の画面で「送信する」を選んだとき。確認の画面で「次回から表示しない」を選んだ場合は、以後はボタンを押したときに確認なしで送信します（設定画面の「AI に送る前に確認する」で確認するように戻せます）。また、設定画面で「端末で読めないときは自動で AI を使う」をオンにした場合（オンにするときに確認します。初期設定はオフです）は、端末で料金を読み取れなかったときに確認なしで送信します。この機能を使わない場合は、写真を送信しません。<br>
+    <strong>送信先</strong>: 運営者が管理するサーバー（Google LLC の Google Cloud 上で動かしています）、および Google LLC（Vertex AI）<br>
+    <strong>利用目的</strong>: 料金看板の写真から料金の規則を読み取るため<br>
+    <strong>送信される情報</strong>: 料金看板の写真 1 枚（本アプリが縮小し、撮影の位置などの付加情報を取り除いたもの）、アプリの正当性を確認するためのトークン（(10) をご覧ください）、および通信に必要な IP アドレス等。駐車位置・端末の ID・利用者の ID・駐車の記録は送信しません。</p>
+    <p><strong>保存と破棄</strong>:</p>
+    <ul>
+      <li>運営者のサーバーは、写真を読み取りの間だけメモリ上で扱い、保存しません。送信元の IP アドレスを含む通信の記録も保存しない設定にしています。運営者のサーバーが残すのは、読み取りの結果の種類・処理にかかった時間などの動作の記録と、日ごとの全体の利用回数だけで、写真や利用者・端末を見分ける情報は含みません。</li>
+      <li>Google は、送信された写真を AI の学習に使わないとしています。ただし、Google の側で、サービスの提供や不正利用の監視のために一定期間保存されることがあります。その取り扱いと期間は、Google の規約に従います。</li>
+      <li>処理は日本国外（米国）で行われます。</li>
+    </ul>
+    <p>読み取った結果は端末内に保存し（第 2 章の「AI の読み取り結果」）、運営者のサーバーには残りません。写真には、人の顔や他の車のナンバープレートなどが写り込む場合があり、その場合はそれも送信されます。送信する前に、写り込みにご注意ください。AI の読み取りは誤ることがあります。結果は看板と見比べてください。<br>
+    詳細: Google Cloud のプライバシーに関する情報 <a href="https://cloud.google.com/privacy">https://cloud.google.com/privacy</a> / Google プライバシーポリシー <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+    <p><strong>(10) アプリの正当性の確認（Firebase App Check）</strong><br>
+    料金看板の AI 読み取りのサーバーが正規の本アプリからだけ使われるよう、Google の Firebase App Check を使います。本アプリは AI 読み取りのときに、端末の OS の仕組みを使って本アプリと端末が改変されていないことを確かめ、その結果のトークンを送信に付けます。AI 読み取りを使わない場合は、この確認を行いません。<br>
+    <strong>送信先</strong>: Google LLC（Firebase App Check。Android では Google Play の Play Integrity、iOS では Apple Inc. の App Attest（使えない端末では DeviceCheck）を通じて確認します）<br>
+    <strong>利用目的</strong>: 不正な呼び出しから AI 読み取りのサーバーを守るため<br>
+    <strong>送信される情報</strong>: 本アプリの情報（識別子・版・署名など）、端末の情報（OS の版・端末の種類など）、端末とアプリの完全性を示す情報（Android では Google Play の確認の結果とライセンスの状態、iOS では Apple が発行する証明）。利用者を見分けるためには使いません。Firebase は確認に使った情報を保持しません。発行したトークンは 1 回だけ使え、同じトークンの使い回しを防ぐために Firebase が最長 30 日保存します（利用者や端末を見分ける情報は含みません）。Play Integrity・App Attest・DeviceCheck に送られた情報の扱いは、Google・Apple の規約に従います。<br>
+    詳細: Firebase のプライバシーとセキュリティ <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> / Apple プライバシーポリシー <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
+
+    <p><strong>(11) クラウドの AI サービス等の利用（今後追加する場合）</strong><br>
+    本アプリは現在、(9) の料金看板の AI 読み取りを除き、写真や写真から読み取った文字を、外部の AI サービスへ送信していません。今後、料金看板や柱・階の表示の読み取りの精度を上げるため、または新しい機能を提供するために、写真・写真から読み取った文字・料金の規則・駐車位置などの情報を、外部の AI サービス（例: Google の Gemini API 等）や、運営者が管理または委託するサーバーへ送信して処理する機能を追加する場合があります。その場合は、次のとおり取り扱います。</p>
     <ul>
       <li>送信先・送信する情報・利用目的は、その機能の提供を始める前に本ポリシーに追記します。</li>
       <li>送信は、利用者がその機能を使うことを選んだとき（設定でオンにしたとき、または送信の前に表示する確認に同意したとき等）に行います。その機能を使わない場合は、これまでどおり端末内の処理だけを使います。</li>
@@ -164,14 +190,15 @@
       <li>写真には、人の顔や他の車のナンバープレートなどが写り込む場合があります。送信する前に、写り込みにご注意ください。</li>
     </ul>
 
-    <p>なお、本アプリは現在、上記以外に、Firebase Analytics、Crashlytics 等の分析・クラッシュレポートを目的とした外部送信 SDK を使用していません。想定外のエラーが起きたときは画面にお知らせを出すだけで、エラーの内容をどこにも送信しません。通知は本アプリが端末内で予約して表示するもので、運営者のサーバー等から送るプッシュ通知は使用していません。</p>
+    <p>なお、本アプリは現在、上記以外に、Firebase Analytics、Crashlytics 等の分析・クラッシュレポートを目的とした外部送信 SDK を使用していません（Firebase は (10) の App Check にだけ使います）。想定外のエラーが起きたときは画面にお知らせを出すだけで、エラーの内容をどこにも送信しません。通知は本アプリが端末内で予約して表示するもので、運営者のサーバー等から送るプッシュ通知は使用していません。</p>
 
     <h2>5. データの保存場所と保持期間</h2>
     <ul>
-      <li>第 2 章に記載した情報は、<strong>利用者の端末内に保存</strong>されます。運営者は現在、これらのデータを保有・保管していません（第 4 章 (9) の機能を追加し、利用者の同意を得て保存する場合を除きます）。</li>
+      <li>第 2 章に記載した情報は、<strong>利用者の端末内に保存</strong>されます。運営者は現在、これらのデータを保有・保管していません（第 4 章 (11) の機能を追加し、利用者の同意を得て保存する場合を除きます）。料金看板の AI 読み取り（第 4 章 (9)）で受け取った写真も保存せず、運営者のサーバーに残るのは、写真や利用者・端末を見分ける情報を含まない動作の記録と、日ごとの全体の利用回数だけです。</li>
       <li>駐車の記録は、利用者が削除するか、本アプリのデータを削除するか、本アプリをアンインストールするまで端末内に保持されます。</li>
       <li>車に戻った後の記録の写真は、設定した保存期間を過ぎると自動で削除します。保存期間は、無料版では 7 日です。「広告なし版」では 7 日・30 日・90 日・180 日・365 日・無期限から選べます（無期限を選ぶと自動では削除しません）。「広告なし版」の購入が無いことをストアが続けて確認した場合（返金を含みます）は、保存期間を 7 日に戻します。お気に入りに登録した記録の写真は削除しません（お気に入りは、無料版では 3 件まで登録できます。「広告なし版」の購入が無いことをストアが続けて確認した場合は、新しいものから 3 件を残してお気に入りを外します）。</li>
       <li>除外する場所は、利用者が削除するか、「すべてのデータを削除」を使うか、本アプリをアンインストールするまで端末内に保持されます。「広告なし版」の購入が無くなった場合も登録は残り、除外として使わなくなるだけです。</li>
+      <li>AI の読み取り結果は、その写真が端末内にある間保存し、写真を削除すると（写真の保存期間を過ぎて自動で削除されたときを含みます）一緒に削除します。AI 読み取りの残り回数は、設定とは別に端末内に保存し、設定画面の「すべてのデータを削除」の対象外です（本アプリをアンインストールすると削除されます）。</li>
       <li>「車から降りたら自動で記録」で取り置いた時刻・位置・気圧は、次に本アプリを開いたときに駐車の記録にするか破棄し、取り置きからは削除します。取り込まれないまま切断が続いた場合も、新しいものから一定の件数だけを残します。</li>
       <li>地図のキャッシュは、Google Maps SDK が端末内に保存・管理します。設定画面の「すべてのデータを削除」の対象外で、これを使っても削除されません。本アプリをアンインストールすると削除されます。このほか、<strong>Android</strong> では端末の「設定」&rarr;「アプリ」&rarr; 本アプリ &rarr;「ストレージ」から本アプリのキャッシュを消去しても削除できます。<strong>iOS</strong> には本アプリのキャッシュだけを消去する設定が無いため、削除するには本アプリをアンインストールしてください。</li>
       <li>第 4 章の第三者サービスを通じて各提供者が収集するデータの保持期間は、各提供者のプライバシーポリシーに従います。</li>
@@ -186,15 +213,16 @@
     </ul>
 
     <h2>6. 第三者提供</h2>
-    <p>運営者は現在、利用者の端末内データを取得していないため、これを第三者へ提供することはありません。</p>
-    <p>第三者へのデータの送信は、第 4 章に記載した地図の表示、住所変換、広告配信、アプリ内課金、ストアの評価、アプリの更新の確認、外部の地図アプリ、文字認識（料金看板の読み取りを含みます）に関するもの、および第 4 章 (9) により今後追加する機能で本ポリシーに追記するもののみです。法令に基づく場合を除き、それ以外の目的で第三者へ利用者データを提供・販売することはありません。</p>
+    <p>運営者は、料金看板の AI 読み取りで受け取る写真（第 4 章 (9)。読み取りのために Google（Vertex AI）へ送り、運営者は保存しません）を除き、利用者の端末内データを取得していないため、これを第三者へ提供することはありません。</p>
+    <p>第三者へのデータの送信は、第 4 章に記載した地図の表示、住所変換、広告配信、アプリ内課金、ストアの評価、アプリの更新の確認、外部の地図アプリ、文字認識（料金看板の読み取りを含みます）、料金看板の AI 読み取り、アプリの正当性の確認に関するもの、および第 4 章 (11) により今後追加する機能で本ポリシーに追記するもののみです。法令に基づく場合を除き、それ以外の目的で第三者へ利用者データを提供・販売することはありません。</p>
 
     <h2>7. 利用者の権利（データの削除・広告 ID のリセット）</h2>
     <ul>
-      <li><strong>端末内データの削除</strong>: 本アプリの履歴画面から、駐車の記録を 1 件ずつ削除できます。設定画面の「すべてのデータを削除」を使うと、記録・写真・設定をまとめて削除できます。「車から降りたら自動で記録」もオフになり、取り置きと覚えた車の Bluetooth 機器も削除します（「広告なし版」の購入状態と地図のキャッシュは残ります。地図のキャッシュについては第 5 章をご覧ください）。本アプリをアンインストールすると、端末内に保存された本アプリのデータはすべて削除されます（iOS で iCloud 等のバックアップに含まれたデータは、そのバックアップを削除するまで残ります）。購入は、再インストール後に設定画面の「購入を復元」で戻せます。</li>
+      <li><strong>端末内データの削除</strong>: 本アプリの履歴画面から、駐車の記録を 1 件ずつ削除できます。設定画面の「すべてのデータを削除」を使うと、記録・写真・設定をまとめて削除できます。「車から降りたら自動で記録」もオフになり、取り置きと覚えた車の Bluetooth 機器も削除します（「広告なし版」の購入状態、AI 読み取りの残り回数、地図のキャッシュは残ります。地図のキャッシュについては第 5 章をご覧ください）。本アプリをアンインストールすると、端末内に保存された本アプリのデータはすべて削除されます（iOS で iCloud 等のバックアップに含まれたデータは、そのバックアップを削除するまで残ります）。購入は、再インストール後に設定画面の「購入を復元」で戻せます。</li>
       <li><strong>位置情報・カメラの利用の停止</strong>: 端末の「設定」から、本アプリの位置情報・カメラの許可をいつでも取り消せます（Android: 「設定」&rarr;「アプリ」&rarr; 本アプリ &rarr;「権限」/ iOS: 「設定」&rarr; 本アプリ）。取り消した後は、駐車位置の記録や写真の撮影ができなくなります。</li>
       <li><strong>自動での記録の停止</strong>: 設定画面の「車から降りたら自動で記録」をオフにすると、車との接続が切れても位置を取得しなくなります。端末の「設定」から、バックグラウンドの位置情報（Android: 位置情報を「アプリの使用中のみ許可」に変更 / iOS: 位置情報を「このAppの使用中のみ許可」に変更）や Bluetooth（Android: 「付近のデバイス」）の許可を取り消すこともできます。iOS では、「ショートカット」アプリで設定したオートメーションを削除することでも止められます。</li>
       <li><strong>通知の停止</strong>: 本アプリの設定画面で各お知らせをオフにするか、端末の「設定」から本アプリの通知の許可を取り消すと、通知を表示しなくなります。</li>
+      <li><strong>AI 読み取りの停止</strong>: 料金看板の AI 読み取りは、利用者が使ったときだけ写真を送信します。設定画面で「端末で読めないときは自動で AI を使う」をオフにすると、自動では送信しなくなります。「AI に送る前に確認する」をオンにすると、「AI で読み直す」を押したときに毎回確認してから送信します（「端末で読めないときは自動で AI を使う」がオンの場合、端末で読めなかったときの自動の送信は確認しません。確認なしで送らないようにするには、自動で使う設定をオフにしてください）。送信した写真は運営者のサーバーに残らないため、運営者が削除の依頼に応じる対象はありません（AI の提供者の側で保存される場合の取り扱いは、第 4 章 (9) のとおり Google の規約に従います）。</li>
       <li><strong>広告 ID のリセット／削除（Android）</strong>: Android の「設定」&rarr;「Google」&rarr;「広告」から、広告 ID のリセットまたは削除、およびパーソナライズ広告のオプトアウトが可能です。</li>
       <li><strong>広告に関する同意の変更</strong>: 同意が必要な地域では、本アプリの設定画面の「広告のプライバシー設定」から変更できます。</li>
     </ul>
@@ -207,11 +235,11 @@
 
     <h2>10. 本ポリシーの改定</h2>
     <p>運営者は、法令の変更やサービス内容の変更に応じて、本ポリシーを改定することがあります。重要な変更を行う場合は、本ポリシーの公開ページ上で告知します。改定後の本ポリシーは、公開ページに掲載された時点から効力を生じます。</p>
-    <p>外部への送信を伴う機能の追加（第 4 章 (9) を含みます）など、利用者の情報の取り扱いを変える場合は、本ポリシーを改定したうえで、本アプリ内でお知らせする場合があります。法令により利用者の同意が必要な場合は、同意を得ます。</p>
+    <p>外部への送信を伴う機能の追加（第 4 章 (11) を含みます）など、利用者の情報の取り扱いを変える場合は、本ポリシーを改定したうえで、本アプリ内でお知らせする場合があります。法令により利用者の同意が必要な場合は、同意を得ます。</p>
     <ul>
       <li>公開ページ: <a href="https://which-level.arrow-code-lab.com/">https://which-level.arrow-code-lab.com/</a></li>
       <li>制定日: 2026年11月16日</li>
-      <li>最終改定日: 2026年11月21日</li>
+      <li>最終改定日: 2026年12月1日</li>
       <li>関連文書: <a href="./terms.html">利用規約</a> / <a href="./legal.html">特定商取引法に基づく表記</a></li>
     </ul>
 
@@ -225,7 +253,9 @@
   <!-- ============ English version ============ -->
   <section id="lang-en" hidden>
     <h1>Privacy Policy (Which Level?)</h1>
-    <p class="meta"><strong>Established: November 16, 2026 / Last revised: November 21, 2026 / Effective date: November 21, 2026</strong></p>
+    <p class="meta"><strong>Established: November 16, 2026 / Last revised: December 1, 2026 / Effective date: December 1, 2026</strong></p>
+
+    <div class="note"><strong>Revision of December 1, 2026</strong>: Added the feature that, when the user chooses, sends a photo of a fee sign through the operator's server to an AI on Google Cloud to read it (Section 4 (9)), the app integrity check used for it (Section 4 (10)), and ads that add uses of AI reading (Section 4 (3)).</div>
 
     <h2>1. Scope and App Information</h2>
     <p>This Privacy Policy (the "Policy") sets out how user information is handled in the mobile application "Which Level?" (Japanese name: どこだっけ; Android package name and iOS bundle ID: com.arrowcodelab.whichlevel, the "App"), provided by an Individual Developer [operator: Arrow Code Lab].</p>
@@ -233,20 +263,22 @@
     <p>The App is not offered in the European Economic Area (EEA), the United Kingdom, or Switzerland.</p>
 
     <h2>2. Information Handled by the App</h2>
-    <p>The App handles the following information. This information is <strong>stored locally on the user's device</strong>. The App currently has no servers managed by the operator and does not send this information to the operator. Information sent outside the device is limited to what is described in Section 4. For how information will be handled if features using cloud AI services or similar are added in the future, see Section 4 (9).</p>
+    <p>The App handles the following information. This information is <strong>stored locally on the user's device</strong>. The only server managed by the operator is the relay for reading fee signs with AI (Section 4 (9)). When the user uses this feature, the relay receives the photo of the fee sign and discards it without storing it once the reading is finished (the app integrity token and the IP address and other information needed for communication described in Section 4 (9) also reach the relay, and these are not stored either). No other information described in this Section is sent to the operator. Information sent outside the device is limited to what is described in Section 4. For how information will be handled if further features using cloud AI services or similar are added in the future, see Section 4 (11).</p>
     <ul>
       <li><strong>Parking location (location information)</strong>: The latitude, longitude and accuracy of where the car is parked. When the App is opened, it automatically saves the time and current location as a parking record. The current location is also used to show the distance and direction to the car. If "Record automatically when you leave the car" is turned on, the App also obtains the location when the connection with the car ends (see Section 3). In addition, when the user runs "Save Parking Spot" from the Quick Settings tile on Android or from Siri or the Shortcuts app on iOS, the App obtains the current location once at that time and turns it into a parking record the next time the App is opened.</li>
       <li><strong>Air pressure</strong>: The air pressure measured by the device's barometer, and when it was measured, used to determine which level of the parking structure you are on.</li>
       <li><strong>Information entered by the user</strong>: Level, pillar number, notes, favorites, and parking fee rules entered or corrected by hand (Japan only).</li>
       <li><strong>Photos</strong>: Photos of the surroundings of the parking spot and of parking fee signs taken with the App's camera, and the labels attached to the photos (up to 5 per record; no audio is recorded). Photos are saved in the App's private storage area and do not appear in the device's photo gallery.</li>
-      <li><strong>Text read from photos</strong>: Text in photos, such as pillar numbers and signs. Text recognition is <strong>processed on the device</strong> using Google ML Kit, and photos are never sent outside the device.</li>
-      <li><strong>Fees read from fee signs</strong> (Japan only): The fee rules read from a photo of a parking fee sign, and the parking fee estimated from them. Reading the text on the fee sign and building the fee rules are <strong>processed on the device</strong>, and neither photos nor the recognized text are sent outside the device (see Section 4 (8)). Fees are read and estimated only when the device's region setting is Japan (or, if no region is set, when the language is Japanese); otherwise, the App only saves the photo of the fee sign.</li>
-      <li><strong>Place names</strong>: The place name obtained from the latitude and longitude of the parking location (using the reverse geocoding described in Section 4).</li>
+      <li><strong>Text read from photos</strong>: Text in photos, such as pillar numbers and signs. Text recognition is <strong>processed on the device</strong> using Google ML Kit, and photos are never sent outside the device (except when AI reading of fee signs is used; see Section 4 (9)).</li>
+      <li><strong>Fees read from fee signs</strong> (Japan only): The fee rules read from a photo of a parking fee sign, and the parking fee estimated from them. Reading the text on the fee sign and building the fee rules are <strong>processed on the device</strong>, and neither photos nor the recognized text are sent outside the device (see Section 4 (8)). However, if the user uses AI reading of fee signs, that photo is sent outside the device (see Section 4 (9)). Fees are read and estimated only when the device's region setting is Japan (or, if no region is set, when the language is Japanese); otherwise, the App only saves the photo of the fee sign.</li>
+      <li><strong>AI reading results</strong> (Japan only; only if AI reading of fee signs is used): The fee rules read by AI, when they were read, whether the photo was sent automatically, whether the result is used for the fee estimate, and a value computed from the photo that was sent (a marker to avoid sending the same photo twice; it is not the photo itself). These are saved per photo and deleted together with the photo.</li>
+      <li><strong>Remaining AI readings</strong> (Japan only): The number of remaining times AI reading of fee signs can be used.</li>
+      <li><strong>Place names</strong>: The place name obtained from the latitude and longitude of the parking location (using the reverse geocoding described in Section 4). For records whose place name could not be obtained, the App saves how many times and when it tried, and tries again after an interval.</li>
       <li><strong>Record status</strong>: When each record was created, whether the car is still parked or you have returned to it, and when you returned.</li>
       <li><strong>Automatic recording data</strong> (only when "Record automatically when you leave the car" is turned on): The time, location (latitude, longitude and accuracy), movement speed and air pressure held when the connection with the car ends. They are turned into a parking record the next time the App is opened, after which the held data is deleted. On Android, the App also saves the name and Bluetooth address of the Bluetooth device remembered as your car, and whether it was learned automatically from Android Auto or chosen by the user.</li>
       <li><strong>Excluded places</strong> (only when using "Record automatically when you leave the car" with the "Ad-free version"): The name, latitude, longitude and radius of places the user registers as places where leaving the car is not recorded, such as home or work (up to 5). The registration screen shows the map starting at the current location.</li>
-      <li><strong>App settings and usage</strong>: Whether initial setup is complete, the last time and screen used, settings such as whether to open the camera right after recording the parking, vibration, whether to take fee signs with the camera's photo mode, preferred map app, photo retention period, appearance (light / dark), whether "Record automatically when you leave the car" and its notification are on, whether fee milestone notifications are on and how many minutes in advance they are shown, when the App last asked for a store rating, which update notice was dismissed and when, and startup timing records.</li>
-      <li><strong>Purchase status</strong>: Whether the "Ad-free version" has been purchased, and how many times in a row the store has answered that there is no purchase (used to decide whether to return the photo retention period to the free version's period).</li>
+      <li><strong>App settings and usage</strong>: Whether initial setup is complete, the last time and screen used, settings such as whether to open the camera right after recording the parking, vibration, whether to take fee signs with the camera's photo mode, preferred map app, photo retention period, appearance (light / dark), whether "Record automatically when you leave the car" and its notification are on, whether fee milestone notifications are on and how many minutes in advance they are shown, whether to use AI reading of fee signs automatically when the device can't read the fee, whether to confirm before sending to AI, when the App last asked for a store rating, which update notice was dismissed and when, and startup timing records.</li>
+      <li><strong>Purchase status</strong>: Whether the "Ad-free version" has been purchased, whether a purchase is pending, and how many times in a row the store has answered that there is no purchase and when the first of those answers was received (used to decide whether to return the photo retention period to the free version's period).</li>
       <li><strong>Map cache</strong>: Map data that has been displayed, temporarily stored on the device by the Google Maps SDK described in Section 4.</li>
     </ul>
     <p>The App has no account registration or login. It does not collect names, email addresses, phone numbers, contacts or similar information.</p>
@@ -269,15 +301,15 @@
       <li><strong>Motion sensors</strong> (iOS: Motion &amp; Fitness): Used to determine which level of the parking structure you are on by measuring air pressure. On Android, no permission is needed to use the barometer.</li>
       <li><strong>Notifications</strong> (Android 13 or later: POST_NOTIFICATIONS / iOS: Notifications): Used to notify you when "Record automatically when you leave the car" has recorded your spot, and of fee milestones (the end of the free period, reaching the maximum fee, and shortly before the maximum-fee period ends). Requested when the user turns these notifications on. Notifications are scheduled and shown by the App on the device, and their text includes times, fees and similar details. They may appear on the lock screen, so change the device's notification settings if needed.</li>
       <li><strong>Vibration</strong> (Android: VIBRATE): Used for vibration feedback during operation and guidance.</li>
-      <li><strong>Internet</strong> (Android: INTERNET): Used for the map, reverse geocoding, advertising, billing and app update check communications described in Section 4.</li>
+      <li><strong>Internet</strong> (Android: INTERNET): Used for the map, reverse geocoding, advertising, billing, app update check, AI reading of fee signs and app integrity check communications described in Section 4.</li>
     </ul>
     <p>On Android, when "Record automatically when you leave the car" is on, after a Bluetooth connection with a possible car (a device identifying itself as car audio or hands-free), the App checks on the device whether Android Auto is in use, and if so, remembers that device as the car. The App does not store or send Android Auto usage.</p>
     <p>In addition, the App uses the device's compass to show the direction of the car. No permission is required for this, and the sensor values are used only for the guidance display and are neither stored nor transmitted.</p>
     <p>Because photos are saved in the App's private storage area, the App does not use permissions to access the photo library or storage. It also does not use the contacts permission. The App does not use the microphone either (on iOS, the App includes a description of microphone use because the camera component used for taking photos requires it, but the App never records audio and does not ask for microphone permission).</p>
     <p>On Android, the map, advertising and billing SDKs described in Section 4 may add permissions needed for their functions (such as use of the Advertising ID, billing, and checking the network state).</p>
 
-    <h2>4. Third-Party Services (Maps, Reverse Geocoding, Advertising, Billing and AI)</h2>
-    <p>The App uses the following third-party services. Data sent to these services is handled in accordance with the privacy policy of each provider.</p>
+    <h2>4. Third-Party Services (Maps, Reverse Geocoding, Advertising, Billing, AI and App Integrity)</h2>
+    <p>The App uses the following third-party services. Data sent to these services is handled in accordance with the privacy policy of each provider. The handling on the server managed by the operator in (9) is governed by this Policy.</p>
 
     <p><strong>(1) Map display (Google Maps)</strong><br>
     The App uses the <strong>Google Maps SDK</strong> (for Android and iOS), provided by Google, to display maps. When a map is displayed, the following information is sent to Google. The App does not send parking notes or photos to Google, but because the displayed map area is near the parking location, <strong>information related to your location is sent to Google in order to display the map</strong>.<br>
@@ -293,7 +325,7 @@
     Details: Google Privacy Policy <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> / Apple Privacy Policy <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
 
     <p><strong>(3) Advertising (Google AdMob)</strong><br>
-    The App uses <strong>Google AdMob (Google Mobile Ads)</strong>, provided by Google, to display banner ads (ads are not shown after purchasing the "Ad-free version").<br>
+    The App uses <strong>Google AdMob (Google Mobile Ads)</strong>, provided by Google, to display banner ads (ads are not shown after purchasing the "Ad-free version"). In addition, to add uses of AI reading of fee signs ((9)), the App shows video or other ads (rewarded ads) when the user chooses to watch them. Rewarded ads are shown when the user chooses, even if the "Ad-free version" has been purchased. The information sent for rewarded ads is the same as for banner ads below. The App checks on the device whether an ad was watched to the end and does not pass any ID that identifies the user to the ads.<br>
     <strong>Recipient</strong>: Google LLC and its affiliates, and Google's advertising partners<br>
     <strong>Purpose</strong>: Delivering ads and measuring their effectiveness<br>
     <strong>Information sent</strong>:</p>
@@ -334,21 +366,43 @@
     When showing directions to the car, the App opens the map app chosen by the user (Google Maps / Apple Maps) and passes it the latitude and longitude of the parking location. Handling in the map app is subject to the privacy policy of its provider.</p>
 
     <p><strong>(7) Text recognition (Google ML Kit)</strong><br>
-    Text recognition from photos is processed on the device, and neither photos nor the recognized text are sent. However, ML Kit may send information about its usage and performance to Google in order to maintain and improve the feature.<br>
+    Text recognition from photos is processed on the device, and neither photos nor the recognized text are sent (if the user uses AI reading of fee signs, that photo is sent as described in (9)). However, ML Kit may send information about its usage and performance to Google in order to maintain and improve the feature.<br>
     <strong>Recipient</strong>: Google LLC<br>
     <strong>Purpose</strong>: Monitoring how ML Kit operates, and maintaining and improving the feature<br>
     <strong>Information sent</strong>: Device information (device model, OS version, etc.), app information, and information about ML Kit usage and performance<br>
     Details: <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></p>
 
     <p><strong>(8) Reading fee signs (on-device AI, Japan only)</strong><br>
-    When building fee rules from a photo of a fee sign, the App uses the AI built into the device and <strong>processes it on the device</strong>. Photos of the sign, the recognized text and the fee rules are never sent outside the device. On devices where on-device AI is not available, the App reads the sign using only its own processing.</p>
+    When building fee rules from a photo of a fee sign, the App uses the AI built into the device and <strong>processes it on the device</strong>. Photos of the sign, the recognized text and the fee rules are never sent outside the device. On devices where on-device AI is not available, the App reads the sign using only its own processing. For the feature that sends the photo to an external AI for reading when the user chooses, see (9) below.</p>
     <ul>
       <li><strong>Android</strong>: Google's Gemini Nano (running on the device's AICore) is used through ML Kit's generative AI feature (GenAI Prompt API). Information about ML Kit usage and performance is sent as described in (7) above. The AI model is obtained by the device (AICore), and the App does not request it.</li>
       <li><strong>iOS</strong>: Apple's Foundation Models (the on-device model of Apple Intelligence) are used.</li>
     </ul>
 
-    <p><strong>(9) Use of cloud AI services and similar (if added in the future)</strong><br>
-    The App currently does not send photos or text read from photos to external AI services. In the future, to improve the accuracy of reading fee signs and pillar or level signs, or to provide new features, the App may add features that send information such as photos, text read from photos, fee rules and parking locations to external AI services (for example, Google's Gemini API) or to servers managed or contracted by the operator for processing. In that case, the information will be handled as follows.</p>
+    <p><strong>(9) AI reading of fee signs (Japan only)</strong><br>
+    When the fee sign cannot be read on the device, or when the user wants to check the result, the App, at the user's request, sends the photo of the fee sign through the operator's server to AI (Google's Gemini) running on Google Cloud's Vertex AI to read the fee rules.<br>
+    <strong>When it is sent</strong>: When the user taps "Re-read with AI" and chooses "Send" on the confirmation screen. If the user selects "Don't show this again" on the confirmation screen, the photo is sent without confirmation the next times the button is tapped (this can be changed back with "Confirm before sending to AI" on the settings screen). If the user turns on "Use AI automatically when the device can't read" on the settings screen (the App asks for confirmation when it is turned on; it is off by default), the photo is sent without confirmation when the fee cannot be read on the device. If you do not use this feature, photos are not sent.<br>
+    <strong>Recipients</strong>: The server managed by the operator (running on Google Cloud of Google LLC) and Google LLC (Vertex AI)<br>
+    <strong>Purpose</strong>: To read the fee rules from the photo of the fee sign<br>
+    <strong>Information sent</strong>: One photo of the fee sign (reduced in size by the App, with additional information such as the shooting location removed), a token used to check that the request comes from the genuine App (see (10)), and the IP address and other information needed for communication. The parking location, device IDs, user IDs and parking records are not sent.</p>
+    <p><strong>Storage and disposal</strong>:</p>
+    <ul>
+      <li>The operator's server handles the photo only in memory while reading it and does not store it. It is also configured not to keep communication logs that include the sender's IP address. The operator's server keeps only operational records, such as the type of result and the processing time, and the total number of uses per day; these do not include the photo or any information that identifies users or devices.</li>
+      <li>Google states that it does not use the photos sent to train AI. However, Google may keep them for a certain period to provide the service or to monitor for abuse. Their handling and retention period are subject to Google's terms.</li>
+      <li>Processing takes place outside Japan (in the United States).</li>
+    </ul>
+    <p>The result is saved on the device ("AI reading results" in Section 2) and is not kept on the operator's server. Photos may contain people's faces, other cars' license plates and the like; if so, these are sent too. Please be careful about what appears in a photo before sending it. AI reading can be wrong. Compare the result with the sign.<br>
+    Details: Google Cloud Privacy <a href="https://cloud.google.com/privacy">https://cloud.google.com/privacy</a> / Google Privacy Policy <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+    <p><strong>(10) App integrity check (Firebase App Check)</strong><br>
+    To make sure the server for AI reading of fee signs is used only by the genuine App, the App uses Google's Firebase App Check. When reading with AI, the App uses the device OS's mechanisms to confirm that the App and the device have not been tampered with, and attaches the resulting token to the request. If you do not use AI reading, this check is not performed.<br>
+    <strong>Recipients</strong>: Google LLC (Firebase App Check; checked through Google Play's Play Integrity on Android, and Apple Inc.'s App Attest (or DeviceCheck on devices where App Attest is not available) on iOS)<br>
+    <strong>Purpose</strong>: To protect the AI reading server from unauthorized requests<br>
+    <strong>Information sent</strong>: Information about the App (identifier, version, signature, etc.), information about the device (OS version, device type, etc.), and information showing the integrity of the device and the App (on Android, the result of Google Play's check and the license status; on iOS, an attestation issued by Apple). It is not used to identify users. Firebase does not keep the information used for the check. Each issued token can be used only once, and Firebase keeps it for up to 30 days to prevent reuse (it contains no information that identifies users or devices). Information sent to Play Integrity, App Attest or DeviceCheck is handled under the terms of Google or Apple.<br>
+    Details: Privacy and Security in Firebase <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> / Apple Privacy Policy <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
+
+    <p><strong>(11) Use of cloud AI services and similar (if added in the future)</strong><br>
+    The App currently does not send photos or text read from photos to external AI services, except for AI reading of fee signs in (9). In the future, to improve the accuracy of reading fee signs and pillar or level signs, or to provide new features, the App may add features that send information such as photos, text read from photos, fee rules and parking locations to external AI services (for example, Google's Gemini API) or to servers managed or contracted by the operator for processing. In that case, the information will be handled as follows.</p>
     <ul>
       <li>The recipients, the information sent and the purposes will be added to this Policy before the feature is made available.</li>
       <li>Information will be sent when the user chooses to use the feature (for example, by turning it on in the settings or by agreeing to a confirmation shown before sending). If you do not use the feature, the App continues to use only on-device processing.</li>
@@ -357,14 +411,15 @@
       <li>Photos may contain people's faces, other cars' license plates and the like. Please be careful about what appears in a photo before sending it.</li>
     </ul>
 
-    <p>Other than the above, the App currently does not use any SDKs that send data externally for analytics or crash reporting, such as Firebase Analytics or Crashlytics. When an unexpected error occurs, the App only shows a notice on the screen and does not send the error details anywhere. Notifications are scheduled and shown by the App on the device, and the App does not use push notifications sent from the operator's servers or similar.</p>
+    <p>Other than the above, the App currently does not use any SDKs that send data externally for analytics or crash reporting, such as Firebase Analytics or Crashlytics (Firebase is used only for App Check in (10)). When an unexpected error occurs, the App only shows a notice on the screen and does not send the error details anywhere. Notifications are scheduled and shown by the App on the device, and the App does not use push notifications sent from the operator's servers or similar.</p>
 
     <h2>5. Data Storage Location and Retention Period</h2>
     <ul>
-      <li>The information described in Section 2 is <strong>stored on the user's device</strong>. The operator currently does not hold or store this data (except where a feature under Section 4 (9) is added and data is kept with the user's consent).</li>
+      <li>The information described in Section 2 is <strong>stored on the user's device</strong>. The operator currently does not hold or store this data (except where a feature under Section 4 (11) is added and data is kept with the user's consent). Photos received for AI reading of fee signs (Section 4 (9)) are not stored either; the operator's server keeps only operational records that do not include the photos or any information identifying users or devices, and the total number of uses per day.</li>
       <li>Parking records are kept on the device until the user deletes them, deletes the App's data, or uninstalls the App.</li>
       <li>Photos in records where you have returned to the car are automatically deleted after the configured retention period. The retention period is 7 days in the free version. In the "Ad-free version", 7, 30, 90, 180 or 365 days or unlimited can be selected (if unlimited is selected, photos are not deleted automatically). If the store repeatedly confirms that there is no purchase of the "Ad-free version" (including after a refund), the retention period is returned to 7 days. Photos in records marked as favorites are not deleted (up to 3 favorites can be registered in the free version; if the store repeatedly confirms that there is no purchase of the "Ad-free version", favorites other than the 3 most recent are removed from favorites).</li>
       <li>Excluded places are kept on the device until the user deletes them, uses "Delete all data", or uninstalls the App. If the "Ad-free version" purchase is no longer present, the registrations remain but are no longer used for exclusion.</li>
+      <li>AI reading results are kept while the photo is on the device and are deleted together with the photo (including when the photo is automatically deleted after the photo retention period). The number of remaining AI readings is stored on the device separately from the settings and is not deleted by "Delete all data" on the settings screen (it is deleted when the App is uninstalled).</li>
       <li>The time, location and air pressure held by "Record automatically when you leave the car" are turned into a parking record or discarded the next time the App is opened, and are then deleted from the held data. Even if disconnections continue without the App being opened, only a limited number of the most recent ones are kept.</li>
       <li>The map cache is stored and managed on the device by the Google Maps SDK. It is not covered by "Delete all data" on the settings screen and is not deleted by it. It is deleted when the App is uninstalled. In addition, on <strong>Android</strong> it can be deleted by clearing the App's cache from the device "Settings" &rarr; "Apps" &rarr; this App &rarr; "Storage". <strong>iOS</strong> has no setting to clear only the App's cache, so to delete it, uninstall the App.</li>
       <li>The retention period for data collected by each provider through the third-party services in Section 4 is subject to that provider's privacy policy.</li>
@@ -379,15 +434,16 @@
     </ul>
 
     <h2>6. Provision to Third Parties</h2>
-    <p>Because the operator currently does not obtain the data on the user's device, the operator does not provide it to third parties.</p>
-    <p>Data is sent to third parties only for the map display, reverse geocoding, ad delivery, in-app purchases, store ratings, app update checks, external map apps and text recognition (including reading fee signs) described in Section 4, and for features added in the future under Section 4 (9) as added to this Policy. Except as required by law, user data is not provided to or sold to third parties for any other purpose.</p>
+    <p>Except for photos received for AI reading of fee signs (Section 4 (9); sent to Google (Vertex AI) for reading and not stored by the operator), the operator does not obtain the data on the user's device, and therefore does not provide it to third parties.</p>
+    <p>Data is sent to third parties only for the map display, reverse geocoding, ad delivery, in-app purchases, store ratings, app update checks, external map apps, text recognition (including reading fee signs), AI reading of fee signs and app integrity checks described in Section 4, and for features added in the future under Section 4 (11) as added to this Policy. Except as required by law, user data is not provided to or sold to third parties for any other purpose.</p>
 
     <h2>7. User Rights (Data Deletion and Advertising ID Reset)</h2>
     <ul>
-      <li><strong>Deleting on-device data</strong>: Parking records can be deleted one at a time from the App's history screen. "Delete all data" on the settings screen deletes all records, photos and settings at once. It also turns off "Record automatically when you leave the car" and deletes the held data and the remembered car Bluetooth device (the purchase status of the "Ad-free version" and the map cache are kept; see Section 5 for the map cache). Uninstalling the App deletes all of the App's data stored on the device (on iOS, data included in iCloud or other backups remains until that backup is deleted). Purchases can be recovered with "Restore purchase" on the settings screen after reinstalling.</li>
+      <li><strong>Deleting on-device data</strong>: Parking records can be deleted one at a time from the App's history screen. "Delete all data" on the settings screen deletes all records, photos and settings at once. It also turns off "Record automatically when you leave the car" and deletes the held data and the remembered car Bluetooth device (the purchase status of the "Ad-free version", the number of remaining AI readings and the map cache are kept; see Section 5 for the map cache). Uninstalling the App deletes all of the App's data stored on the device (on iOS, data included in iCloud or other backups remains until that backup is deleted). Purchases can be recovered with "Restore purchase" on the settings screen after reinstalling.</li>
       <li><strong>Stopping the use of location and camera</strong>: You can revoke the App's location and camera permissions at any time from the device settings (Android: "Settings" &rarr; "Apps" &rarr; this App &rarr; "Permissions" / iOS: "Settings" &rarr; this App). After revoking them, the App can no longer record parking locations or take photos.</li>
       <li><strong>Stopping automatic recording</strong>: Turning off "Record automatically when you leave the car" on the settings screen stops the App from obtaining location when the connection with the car ends. You can also revoke the background location permission (Android: change location to "Allow only while using the app" / iOS: change location to "While Using the App") or the Bluetooth permission (Android: "Nearby devices") from the device settings. On iOS, you can also stop it by deleting the automation you set up in the Shortcuts app.</li>
       <li><strong>Stopping notifications</strong>: Turning off each notification on the App's settings screen, or revoking the App's notification permission from the device settings, stops notifications from being shown.</li>
+      <li><strong>Stopping AI reading</strong>: AI reading of fee signs sends a photo only when the user uses it. Turning off "Use AI automatically when the device can't read" on the settings screen stops automatic sending. Turning on "Confirm before sending to AI" makes the App ask every time before sending when "Re-read with AI" is tapped (if "Use AI automatically when the device can't read" is on, automatic sending when the fee cannot be read on the device is done without confirmation; to avoid sending without confirmation, turn the automatic setting off). Because photos sent are not kept on the operator's server, there is nothing for the operator to delete on request (any storage on the AI provider's side is subject to Google's terms, as described in Section 4 (9)).</li>
       <li><strong>Resetting / deleting the Advertising ID (Android)</strong>: From the Android "Settings" &rarr; "Google" &rarr; "Ads", the user can reset or delete the advertising ID and opt out of personalized advertising.</li>
       <li><strong>Changing consent for advertising</strong>: In regions where consent is required, the user can change it from "Ad privacy settings" on the App's settings screen.</li>
     </ul>
@@ -400,11 +456,11 @@
 
     <h2>10. Changes to This Policy</h2>
     <p>The operator may revise this Policy in response to changes in laws or in the service. If any material change is made, it will be announced on the published page of this Policy. The revised Policy takes effect from the time it is posted on the published page.</p>
-    <p>When changing how user information is handled, such as adding a feature that sends data externally (including under Section 4 (9)), the operator will revise this Policy and may announce the change in the App. Where the user's consent is required by law, the operator will obtain it.</p>
+    <p>When changing how user information is handled, such as adding a feature that sends data externally (including under Section 4 (11)), the operator will revise this Policy and may announce the change in the App. Where the user's consent is required by law, the operator will obtain it.</p>
     <ul>
       <li>Published page: <a href="https://which-level.arrow-code-lab.com/">https://which-level.arrow-code-lab.com/</a></li>
       <li>Established: November 16, 2026</li>
-      <li>Last revised: November 21, 2026</li>
+      <li>Last revised: December 1, 2026</li>
       <li>Related documents: <a href="./terms.html">Terms of Service</a> / <a href="./legal.html">Legal Notice</a></li>
     </ul>
 
