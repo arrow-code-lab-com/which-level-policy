@@ -60,8 +60,8 @@
 
 <script>
   // アプリの共有文がこのページを指すので、URL は変えない。行き先のストアはここだけで変えられる。
-  // App Store で公開したら、App Store Connect のアプリ ID（数字だけ）を入れる。
-  var APP_STORE_ID = null;
+  // App Store Connect のアプリ ID（数字だけ）。null にすると iPhone では「準備中」と出る。
+  var APP_STORE_ID = '6841524073';
   var APP_STORE_URL = APP_STORE_ID ? 'https://apps.apple.com/app/id' + APP_STORE_ID : null;
   var PLAY_URL = 'https://play.google.com/store/apps/details?id=com.arrowcodelab.whichlevel';
 
