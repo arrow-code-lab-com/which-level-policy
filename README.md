@@ -10,6 +10,6 @@
 - 特定商取引法に基づく表記: https://which-level.arrow-code-lab.com/legal.html
 - アプリを入れる（端末に合うストアへ振り分け）: https://which-level.arrow-code-lab.com/app.html
   - アプリの共有文がこの URL を載せて送り先へ渡るので、ファイル名は変えないでください
-  - App Store で公開したら、`app.html` の `APP_STORE_ID` にアプリ ID を入れてください。それまで iPhone では「準備中」と出ます
+  - iPhone の行き先は `app.html` の `APP_STORE_ID`（App Store のアプリ ID: 6841524073）で決まります
 
 カスタムドメインは `which-level.arrow-code-lab.com` です。DNS に `which-level` → `arrow-code-lab-com.github.io` の CNAME レコードが必要です。
